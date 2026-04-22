@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "name": "bla",
+      "gender": "male",
+      "dob": "2026-01-01",
+      "state": "AP",
+      "status": "Inactive",
+      "file": "blob:http://localhost:3000/ff2db26c-29e8-45fe-952b-f22da4ecd32e"
+    },
+    {
+      "id": "2",
+      "name": "black",
+      "gender": "female",
+      "dob": "2026-01-14",
+      "state": "Telangana",
+      "status": "Inactive",
+      "file": "blob:http://localhost:3000/e40c187b-271f-42fa-b926-ce69cb90585c"
+    }
+  ]
+}
